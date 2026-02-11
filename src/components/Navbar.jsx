@@ -1,5 +1,10 @@
 import { Link, NavLink } from "react-router-dom";
+import { useContext } from "react";
+import BudgetContext from "../context/BudgetContext";
+
 function NavBar() {
+    const { budgetMode, setBudgetMode } = useContext(BudgetContext);
+
     return (
         <nav className="navbar navbar-dark bg-secondary">
             <div className='container d-flex justify-content-between align-items-center'>
@@ -9,9 +14,14 @@ function NavBar() {
                     <NavLink className="btn btn-dark" to="/">HomePage</NavLink>
                     <NavLink className="btn btn-dark" to="/about">About</NavLink>
                 </div>
+                <button
+                    className={`btn ${budgetMode ? "btn-danger" : "btn-success"}`}
+                    onClick={() => setBudgetMode(!budgetMode)}>
+                    {budgetMode ? "Disattiva Modalità Budget" : "Attiva Modalità Budget"}
+                </button>
             </div>
         </nav >
     )
 }
 
-export default NavBar
+export default NavBar;
