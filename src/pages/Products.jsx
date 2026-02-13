@@ -1,6 +1,6 @@
 import axios from 'axios'
 import { useState, useEffect } from 'react'
-import { Link, NavLink } from "react-router-dom";
+import { Link } from "react-router-dom";
 import BudgetContext from '../context/BudgetContext';
 import { useContext } from 'react';
 
@@ -32,7 +32,8 @@ function Products() {
 
 
     return (
-        <div className="container mt-5">
+
+        <div className="container">
             <h1 className="text-center mb-4">Products</h1>
 
             <div className="row g-4 justify-content-center">
@@ -56,6 +57,7 @@ function Products() {
                 ))}
             </div>
         </div>
+
     );
 }
 

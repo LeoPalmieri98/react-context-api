@@ -6,7 +6,7 @@ function NavBar() {
     const { budgetMode, setBudgetMode } = useContext(BudgetContext);
 
     return (
-        <nav className="navbar navbar-dark bg-secondary">
+        <nav id="nav-fix" className="navbar navbar-dark bg-secondary">
             <div className='container d-flex justify-content-between align-items-center'>
                 <img id="logo-nav" src="/img/logo.png" alt="logoFakeStore" />
                 <div className="d-flex gap-3">

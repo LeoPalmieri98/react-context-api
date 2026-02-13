@@ -6,7 +6,9 @@
 
 body {
   font-family: sans-serif;
+  padding-top: 80px;
 }
+
 
 #logo-nav {
   width: 5rem;
@@ -33,4 +35,17 @@ body {
 
 .card-details {
   width: 30rem;
+}
+
+
+
+#nav-fix {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 999;
+}
+
+html {
+  scrollbar-gutter: stable;
 }
