@@ -9,7 +9,6 @@ body {
   padding-top: 80px;
 }
 
-
 #logo-nav {
   width: 5rem;
   padding: 1rem;
@@ -37,8 +36,6 @@ body {
   width: 30rem;
 }
 
-
-
 #nav-fix {
   position: fixed;
   width: 100%;
@@ -48,4 +45,9 @@ body {
 
 html {
   scrollbar-gutter: stable;
+}
+
+.btn-budget {
+  min-width: 220px;
+  text-align: center;
 }

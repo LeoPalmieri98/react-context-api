@@ -15,7 +15,7 @@ function NavBar() {
                     <NavLink className="btn btn-dark" to="/about">About</NavLink>
                 </div>
                 <button
-                    className={`btn ${budgetMode ? "btn-danger" : "btn-success"}`}
+                    className={`btn btn-budget ${budgetMode ? "btn-danger" : "btn-success"}`}
                     onClick={() => setBudgetMode(!budgetMode)}>
                     {budgetMode ? "Disattiva Modalità Budget" : "Attiva Modalità Budget"}
                 </button>
